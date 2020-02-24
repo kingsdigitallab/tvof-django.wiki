@@ -62,3 +62,15 @@ Another important point is that, to some extent, the files are dependent. The al
 For that reason, the recommended practice is to **plan your next release in advance with the rest of the team and agree on a day where you test on the staging site then deploy everything together to the live site**. With this approach it is easier to ensure that the release forms a coherent whole, especially prepared for stabilised for a given date. You might want to work in cycles, where you publish a new version at the end of every two week or every month.
 
 Note that the **search files should always be copied together**, I can't see a reason at the moment for copying the kwic and not the tokenised files or vice versa.
+
+As explained in the next section there is a very small risk of breaking part of the live site. It is therefore **preferable that you publish things on the live site in the morning on a weekday before Friday**. If you want to be extra cautious you can let us know in advance, at least the first few times.
+
+## Is there a risk of breaking things?
+
+It is very low. Especially if you have tested before deploying to the live site. 
+
+The worst that could happen is that some of your files are invalid (e.g. incorrect XML, or wrong file uploaded by mistake) and the corresponding part of the site will stop to work (e.g. Error message on the Text Viewer). Hence the importance of testing the staging site first. 
+
+If that happens on the staging site you can first look into the logs to see any possible errors, or look at the validation step of the conversions scripts on your machine. If you manage to find and correct the error, just wait until your corrected version is downloaded from Dropbox or manually upload a new version of the search files. If the files are valid then the error on the site should disappear.
+
+If you can't find the error, please do let KDL know and we'll investigate. **Please let us know immediately if something wrong happens on the live site**.
