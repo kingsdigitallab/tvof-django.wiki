@@ -8,7 +8,7 @@ https://tvof2-stg.kdl.kcl.ac.uk/data_release
 
 The page shows the status of the files on the staging site (left hand side) and the live web site (right hand side).
 
-# Data workflow overview
+# Data workflow
 
 ## TEI files
 
@@ -49,3 +49,16 @@ The [scripts are also available on github](https://github.com/kingsdigitallab/tv
 
 **It is important** that the two tokenised files were generated at the same time as you've created the kwic-in file that you imported into Lemming. Otherwise the tokenised files may contain para, seg and word numbers that don't match those found on the kwic-out file exported from XML and the information on the search page will be either incomplete or point to the wrong place.
 
+## How do I publish the data to the live site?
+
+Short answer: tick the checkbox in front of the files you want to publish then click 'Apply'. This will copy the files across and the results should be visible almost immediately, except on the Search page which may take up to 10 minutes due to the re-indexing task.
+
+### Best practices
+
+Technically you can copy any number of file across at any time. However one golden rule is to **always thoroughly test the content on the staging site first** (by going to the Text Viewer, Alignment, Search, Bibliography pages) **before you copy to the live site; then test thoroughly again on the live site** to make sure everything went ok and correspond to the staging site.
+
+Another important point is that, to some extent, the files are dependent. The alignment files refer to seg numbers in Royal, which may point to particular bibliographic references and the search results point to paragraphs in the Text Viewer. 
+
+For that reason, the recommended practice is to **plan your next release in advance with the rest of the team and agree on a day where you test on the staging site then deploy everything together to the live site**. With this approach it is easier to ensure that the release forms a coherent whole, especially prepared for stabilised for a given date. You might want to work in cycles, where you publish a new version at the end of every two week or every month.
+
+Note that the **search files should always be copied together**, I can't see a reason at the moment for copying the kwic and not the tokenised files or vice versa.
