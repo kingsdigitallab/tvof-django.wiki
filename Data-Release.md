@@ -41,3 +41,11 @@ To prepare the zip file: copy the three files in an empty folder on your compute
 
 Once you have uploaded the zip file, the **Indexing** task/job will automatically begin. It also takes less than 10 minutes. At the end you should be able to check the results immediately on the search page. 
 
+### Where do fr-tokenised.xml and royal-tokenised.xml come from?
+
+You can generate them from the TEI files of the edition using the conversion and tokenisation scripts KDL has shared with you in Dropbox. You need python 2 on your computer to run them. Please let us know if you need help. 
+
+The [scripts are also available on github](https://github.com/kingsdigitallab/tvof-kiln/tree/develop/preprocess/prepare). The one that creates everything for you is called doall.py.
+
+**It is important** that the two tokenised files were generated at the same time as you've created the kwic-in file that you imported into Lemming. Otherwise the tokenised files may contain para, seg and word numbers that don't match those found on the kwic-out file exported from XML and the information on the search page will be either incomplete or point to the wrong place.
+
