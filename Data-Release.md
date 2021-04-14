@@ -2,9 +2,9 @@
 
 The Data Release web page on the staging site allows the project team to upload lemmatised keywords in context (kwic) from Lemming and deploy the various converted TEI files to the public site (also called live site).
 
-https://tvof2-stg.kdl.kcl.ac.uk/data_release
+https://tvof3-stg.kdl.kcl.ac.uk/data_release
 
-![Data Release web page](https://github.com/kingsdigitallab/tvof-django/raw/develop/doc/img/data_release.png)
+![Data Release web page](https://github.com/kingsdigitallab/tvof-django/raw/master/docs/data_release.png)
 
 The page shows the status of the files on the staging site (left hand side) and the live web site (right hand side).
 
